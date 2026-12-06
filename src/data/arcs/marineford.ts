@@ -763,6 +763,12 @@ export const marineford: Arc = {
       affiliation: 'World Nobles',
       debut: 'Chapter 587',
     },
+    {
+      id: 'tibany',
+      name: 'Tibany',
+      affiliation: 'Kamabakka Kingdom',
+      debut: 'Chapter 543',
+    },
   ],
   relations: [
     { from: 'roger', to: 'ace', type: 'parent' },
@@ -1183,5 +1189,6 @@ export const marineford: Arc = {
       type: 'influenced',
       note: 'Raised her to think the Gray Terminal poor deserved to burn',
     },
+    { from: 'tibany', to: 'ivankov', type: 'loyalty' },
   ],
 };

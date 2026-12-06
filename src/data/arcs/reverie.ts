@@ -90,6 +90,30 @@ export const reverie: Arc = {
       affiliation: 'Revolutionary Army',
       debut: 'Chapter 905',
     },
+    {
+      id: 'furrari',
+      name: 'Furrari',
+      affiliation: 'Levely',
+      debut: 'Chapter 906',
+    },
+    {
+      id: 'jeep',
+      name: 'Jeep',
+      affiliation: 'Levely',
+      debut: 'Chapter 906',
+    },
+    {
+      id: 'tritobu',
+      name: 'Tritobu',
+      affiliation: 'Levely',
+      debut: 'Chapter 906',
+    },
+    {
+      id: 'wheel',
+      name: 'Wheel',
+      affiliation: 'Levely',
+      debut: 'Chapter 906',
+    },
   ],
   relations: [
     { from: 'saturn', to: 'imu', type: 'loyalty' },
@@ -166,5 +190,7 @@ export const reverie: Arc = {
     { from: 'charlos', to: 'saturn', type: 'loyalty' },
     { from: 'shalria', to: 'saturn', type: 'loyalty' },
     { from: 'mjosgard', to: 'saturn', type: 'loyalty' },
+    { from: 'furrari', to: 'tritobu', type: 'parent' },
+    { from: 'jeep', to: 'wheel', type: 'parent' },
   ],
 };
